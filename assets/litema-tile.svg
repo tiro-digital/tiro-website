@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="34" viewBox="0 0 68 34">
+  <!-- Tiro litema tile: inspired by Sesotho/Setswana litema painted-wall patterns. Repeat horizontally. -->
+  <rect width="68" height="34" fill="#0B2440"/>
+  <path d="M0 34 L17 6 L34 34 Z" fill="#17A589"/>
+  <path d="M34 0 L51 28 L68 0 Z" fill="#0E7A64"/>
+  <path d="M6 34 L17 16 L28 34" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".55"/>
+  <path d="M40 0 L51 18 L62 0" fill="none" stroke="#1BBF9E" stroke-width="2" opacity=".7"/>
+</svg>
