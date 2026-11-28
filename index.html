@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tiro Digital — Municipal finance software &amp; advisory</title>
+<meta name="description" content="Tiro Digital helps South African municipalities run the full municipal cycle — IDP, budget, SDBIP, billing and revenue, procurement, assets, MBRR reporting and the audit file — on one working platform, backed by hands-on advisory." />
+<meta property="og:title" content="Tiro Digital" />
+<meta property="og:description" content="The municipal finance platform, built — not just promised." />
+<meta property="og:type" content="website" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='1'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%231bbf9e'/%3E%3Cstop%20offset='1'%20stop-color='%230e7a64'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='url(%23g)'/%3E%3Crect%20x='9'%20y='15'%20width='3'%20height='7'%20rx='1.1'%20fill='%230b2440'/%3E%3Crect%20x='20'%20y='12.5'%20width='3'%20height='9.5'%20rx='1.1'%20fill='%230b2440'/%3E%3Crect%20x='6.5'%20y='8'%20width='19'%20height='3.4'%20rx='1.3'%20fill='%23fff'/%3E%3Crect%20x='14.3'%20y='8'%20width='3.4'%20height='14'%20rx='1.3'%20fill='%23fff'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0b2440; --navy-2:#0f2d50; --navy-3:#08182d; --teal:#17a589; --teal-d:#0e7a64;
+    --ink:#15202e; --muted:#5b6b7d; --line:#e6ebf1; --bg:#fff; --soft:#f5f8fb;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 26px;}
+  .eyebrow{color:var(--teal);font-weight:600;font-size:13px;letter-spacing:.09em;text-transform:uppercase;}
+  section{padding:84px 0;}
+
+  /* nav */
+  header{position:sticky;top:0;z-index:50;background:var(--navy-3);border-bottom:1px solid rgba(255,255,255,.08);}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px;}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:20px;color:#fff;letter-spacing:-.01em;}
+  .brand .mark{width:34px;height:34px;border-radius:8px;background:var(--teal);display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none;}
+  .brand .mark svg{display:block;width:100%;height:100%;}
+  .menu{display:flex;align-items:center;gap:30px;}
+  .menu a{color:#cdd8e6;font-size:15px;font-weight:500;}
+  .menu a:hover{color:#fff;}
+  .menu .cta{background:var(--teal);color:#fff;padding:9px 18px;border-radius:8px;font-weight:600;}
+  .menu .cta:hover{background:var(--teal-d);}
+  .menu .login{color:#fff;border:1px solid rgba(255,255,255,.32);padding:8px 16px;border-radius:8px;font-weight:600;}
+  .menu .login:hover{background:rgba(255,255,255,.08);}
+  @media(max-width:860px){.menu a:not(.cta):not(.login){display:none;}}
+
+  /* hero */
+  .hero{background:linear-gradient(180deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;position:relative;overflow:hidden;}
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:78px;padding-bottom:86px;}
+  .hero h1{font-size:clamp(34px,4.6vw,54px);line-height:1.07;font-weight:800;letter-spacing:-.025em;margin:16px 0 18px;}
+  .hero .lead{font-size:clamp(17px,2vw,20px);color:#c5d2e2;max-width:560px;margin-bottom:30px;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:10px;font-weight:600;font-size:16px;cursor:pointer;transition:.15s;}
+  .btn-primary{background:var(--teal);color:#fff;}.btn-primary:hover{background:var(--teal-d);}
+  .btn-ghost{border:1px solid rgba(255,255,255,.3);color:#fff;}.btn-ghost:hover{background:rgba(255,255,255,.08);}
+  .hero-art{display:flex;justify-content:center;}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;}.hero-art{display:none;}}
+
+  /* trust strip */
+  .strip{background:var(--navy-3);color:#bcdfd6;}
+  .strip .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:center;padding:18px 26px;font-size:14px;font-weight:500;}
+  .strip span{display:inline-flex;align-items:center;gap:9px;}
+  .strip .dot{color:var(--teal);}
+
+  /* section heading */
+  .head{max-width:680px;margin-bottom:46px;}
+  .head h2{font-size:clamp(26px,3.2vw,36px);font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:12px 0 12px;}
+  .head p{color:var(--muted);font-size:17px;}
+  .center{margin-left:auto;margin-right:auto;text-align:center;}
+
+  /* solutions grid */
+  .sol-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 40px;}
+  .sol{display:flex;gap:16px;padding:22px 0;border-top:1px solid var(--line);}
+  .sol .ic{flex:none;width:44px;height:44px;border-radius:10px;background:#e8f6f2;color:var(--teal-d);display:flex;align-items:center;justify-content:center;}
+  .sol h3{font-size:17px;font-weight:600;color:var(--navy);margin-bottom:3px;}
+  .sol p{font-size:15px;color:var(--muted);}
+
+  /* platform */
+  .platform{background:var(--soft);}
+  .mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;}
+  .mod{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 26px;}
+  .mod .ic{width:48px;height:48px;border-radius:12px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:16px;}
+  .mod h3{font-size:19px;font-weight:700;color:var(--navy);margin-bottom:8px;}
+  .mod .intro{font-size:14.5px;color:var(--muted);margin-bottom:14px;}
+  .mod ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
+  .mod li{position:relative;padding-left:24px;font-size:14.5px;color:var(--ink);}
+  .mod li::before{content:"";position:absolute;left:0;top:8px;width:12px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg);}
+
+  /* full module map (suites + chips) */
+  .suitemap{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:14px;margin-bottom:44px;}
+  .suite{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;}
+  .suite h4{font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--teal-d);margin-bottom:9px;font-weight:700;}
+  .suite .chips{display:flex;flex-wrap:wrap;gap:6px;}
+  .suite .chip{font-size:12.5px;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--ink);white-space:nowrap;}
+
+  /* why */
+  .why{background:var(--navy);color:#fff;}
+  .why .head h2{color:#fff;}.why .head p{color:#c5d2e2;}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;}
+  .why-item .n{color:var(--teal);font-weight:700;font-size:14px;letter-spacing:.05em;margin-bottom:10px;}
+  .why-item h3{font-size:18px;font-weight:600;margin-bottom:7px;}
+  .why-item p{color:#bccadb;font-size:15px;}
+
+  /* who we serve */
+  .serve{background:#fff;}
+  .serve-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+  .serve-card{border:1px solid var(--line);border-radius:14px;padding:24px 22px;background:var(--soft);}
+  .serve-card .ic{width:42px;height:42px;border-radius:10px;background:#e8f6f2;color:var(--teal-d);display:flex;align-items:center;justify-content:center;margin-bottom:14px;}
+  .serve-card h3{font-size:16.5px;font-weight:700;color:var(--navy);margin-bottom:5px;}
+  .serve-card p{font-size:14.5px;color:var(--muted);}
+
+  /* contact */
+  .contact-card{background:var(--navy);color:#fff;border-radius:22px;padding:56px 40px;text-align:center;}
+  .contact-card h2{font-size:clamp(26px,3vw,34px);font-weight:800;margin-bottom:14px;}
+  .contact-card p{color:#c5d2e2;font-size:18px;margin:0 auto 32px;max-width:540px;}
+  .crow{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:center;font-size:16px;color:#dbe6f1;}
+  .crow span{display:inline-flex;align-items:center;gap:9px;}.crow .ic{color:var(--teal);display:inline-flex;}
+
+  /* footer */
+  footer{background:var(--navy-3);color:#9fb0c4;padding:40px 0;}
+  .foot{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;font-size:14px;}
+  .foot .brand{font-size:18px;}
+  .tag{font-style:italic;color:#7e93ab;}
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap nav">
+      <div class="brand"><span class="mark"><svg viewBox="0 0 32 32" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="tgN" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1bbf9e"/><stop offset="1" stop-color="#0e7a64"/></linearGradient></defs><rect width="32" height="32" rx="7" fill="url(#tgN)"/><rect x="9" y="15" width="3" height="7" rx="1.1" fill="#0b2440"/><rect x="20" y="12.5" width="3" height="9.5" rx="1.1" fill="#0b2440"/><rect x="6.5" y="8" width="19" height="3.4" rx="1.3" fill="#fff"/><rect x="14.3" y="8" width="3.4" height="14" rx="1.3" fill="#fff"/></svg></span> Tiro Digital</div>
+      <nav class="menu">
+        <a href="#platform">Platform</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#why">Why Tiro</a>
+        <a href="#approach">Approach</a>
+        <a class="cta" href="mailto:info@tirodigital.co.za">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" style="padding:0;">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Municipal finance &mdash; software &amp; advisory</span>
+        <h1>The municipal finance platform, built &mdash; not just promised.</h1>
+        <p class="lead">Tiro Digital helps South African municipalities run the full municipal cycle &mdash; IDP and budget, billing and revenue, procurement, assets, MBRR and the audit file &mdash; on one working platform, backed by hands-on advisory.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#platform">Explore the platform</a>
+          <a class="btn btn-ghost" href="mailto:info@tirodigital.co.za">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg width="320" height="300" viewBox="0 0 320 300" fill="none">
+          <rect x="40" y="60" width="240" height="170" rx="14" fill="#103258" stroke="#1f4470"/>
+          <rect x="40" y="60" width="240" height="34" rx="14" fill="#0c2848"/>
+          <circle cx="60" cy="77" r="4" fill="#17a589"/><circle cx="76" cy="77" r="4" fill="#365a82"/><circle cx="92" cy="77" r="4" fill="#365a82"/>
+          <rect x="60" y="116" width="92" height="10" rx="5" fill="#2a4d75"/>
+          <rect x="60" y="136" width="140" height="8" rx="4" fill="#21436a"/>
+          <rect x="60" y="178" width="40" height="34" rx="4" fill="#17a589"/>
+          <rect x="108" y="166" width="40" height="46" rx="4" fill="#2a6f9e"/>
+          <rect x="156" y="150" width="40" height="62" rx="4" fill="#17a589"/>
+          <rect x="204" y="174" width="40" height="38" rx="4" fill="#2a6f9e"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span><span class="dot">&#9679;</span> mSCOA-native</span>
+      <span><span class="dot">&#9679;</span> MFMA-aligned</span>
+      <span><span class="dot">&#9679;</span> NT-ready outputs</span>
+      <span><span class="dot">&#9679;</span> Audit trail &amp; tenant isolation</span>
+    </div>
+  </div>
+
+  <section id="solutions">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Solutions</span>
+        <h2>From the chart of accounts to the audited outcome.</h2>
+        <p>One practice across the whole municipal finance journey &mdash; the software, the advisory, and the people to run it.</p>
+      </div>
+      <div class="sol-grid">
+        <div class="sol"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Advisory</h3><p>mSCOA &amp; MFMA compliance, data-string credibility, NT submissions.</p></div></div>
+        <div class="sol"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><div><h3>Implementation</h3><p>Get the platform live in your municipality, configured to your chart.</p></div></div>
+        <div class="sol"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="20" x2="5" y2="12"/><line x1="12" y1="20" x2="12" y2="5"/><line x1="19" y1="20" x2="19" y2="9"/></svg></span><div><h3>Reporting</h3><p>MBRR schedules, s71/s72 packs and clean A&ndash;SC tables that reconcile.</p></div></div>
+        <div class="sol"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><div><h3>Diagnostics</h3><p>Data-string and chain-credibility reviews before NT says no.</p></div></div>
+        <div class="sol"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-4 9 4-9 4-9-4z"/><path d="M7 11v4c0 1.2 2.2 2.5 5 2.5s5-1.3 5-2.5v-4"/></svg></span><div><h3>Training</h3><p>Masterclasses and hands-on upskilling for finance teams and CFOs.</p></div></div>
+        <div class="sol"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M21 3l-9 9"/></svg></span><div><h3>Support</h3><p>Ongoing updates that track every new regulation and NT change.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="platform" class="platform">
+    <div class="wrap">
+      <div class="head center">
+        <span class="eyebrow">The platform</span>
+        <h2>What's inside Tiro</h2>
+        <p>A unified municipal system &mdash; one chart, one audit trail, every module from planning to payment talking to each other. Eight suites; here's the full map, then the detail.</p>
+      </div>
+
+      <div class="suitemap">
+        <div class="suite"><h4>Planning &amp; participation</h4><div class="chips"><span class="chip">IDP</span><span class="chip">Budget (MTREF)</span><span class="chip">SDBIP</span><span class="chip">Public IDP comment portal</span></div></div>
+        <div class="suite"><h4>Revenue &amp; billing</h4><div class="chips"><span class="chip">Consumer accounts</span><span class="chip">Metering &amp; walks</span><span class="chip">Tariffs</span><span class="chip">Billing runs &amp; statements</span><span class="chip">Credit control &amp; FBS</span></div></div>
+        <div class="suite"><h4>Financial core</h4><div class="chips"><span class="chip">General ledger</span><span class="chip">Payables</span><span class="chip">Receivables</span><span class="chip">Cash book &amp; bank recon</span><span class="chip">EFT payments</span><span class="chip">Investments</span></div></div>
+        <div class="suite"><h4>Procurement &amp; contracts</h4><div class="chips"><span class="chip">SCM / Expenditure Pack</span><span class="chip">Configurable workflows</span><span class="chip">Contract register</span><span class="chip">Supplier portal (MBD)</span></div></div>
+        <div class="suite"><h4>Assets</h4><div class="chips"><span class="chip">GRAP 17 register</span><span class="chip">Depreciation runs</span><span class="chip">Verification &amp; disposal</span><span class="chip">Maintenance feeds</span></div></div>
+        <div class="suite"><h4>Reporting &amp; statements</h4><div class="chips"><span class="chip">MBRR Reporter</span><span class="chip">AFS (GRAP)</span><span class="chip">Document Builder</span></div></div>
+        <div class="suite"><h4>Governance &amp; assurance</h4><div class="chips"><span class="chip">Risk register</span><span class="chip">Compliance calendar</span><span class="chip">Audit findings</span><span class="chip">Certificates</span><span class="chip">Records</span></div></div>
+        <div class="suite"><h4>Intelligence &amp; integration</h4><div class="chips"><span class="chip">Tso &mdash; AI assistant</span><span class="chip">ERP adapters</span><span class="chip">Ingest APIs</span><span class="chip">Municipal website CMS</span></div></div>
+      </div>
+
+      <div class="mods">
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9-9 9 9"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg></span><h3>IDP</h3><p class="intro">The integrated development plan, structured and council-ready.</p><ul><li>Strategic objectives, KPAs and projects in one register</li><li>Community inputs and public-participation tracking</li><li>Council workflow and adoption status</li><li>Feeds straight into the budget</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v16"/></svg></span><h3>Budget</h3><p class="intro">Fully regulatory, mSCOA-native budgeting across every cycle.</p><ul><li>ORGB, TABB, ADJB and MTREF cycles</li><li>mSCOA posting rules and data-string generation</li><li>Adjustments budgets (ADJB) and virements, with allocation rules across votes</li><li>Links IDP projects to budget lines</li><li>DORA conditional-grant management, plus commitment &amp; encumbrance control (MFMA s15/s32)</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></span><h3>SDBIP</h3><p class="intro">Turns the budget into measurable delivery targets.</p><ul><li>Service-delivery targets linked to budget</li><li>Quarterly and monthly performance tracking</li><li>Departmental scorecards, HOD accountability and implementation plans</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span><h3>Billing &amp; Revenue</h3><p class="intro">Consumer billing that ties straight back to the ledger and the schedules.</p><ul><li>Consumer accounts, tariff structures and block tariffs</li><li>Meter walks, reading batches and reading adjustments</li><li>Billing runs &rarr; consumer statements, ready to send</li><li>Credit control, debt collection and indigent / free basic services (FBS) policy</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h14v14"/><path d="M4 19a2 2 0 0 1 2-2h14v4H6a2 2 0 0 1-2-2z"/><path d="M9 7h6M9 11h4"/></svg></span><h3>Financial Core &mdash; GL &middot; AP &middot; AR &middot; Cash</h3><p class="intro">The mSCOA ledger at the centre &mdash; subledgers, cash and payments around it.</p><ul><li>General ledger with journals and period control</li><li>Accounts payable &amp; receivable subledgers</li><li>Cash book with bank reconciliation</li><li>EFT payment runs and an investment register</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v5h5"/><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M8 13h8M8 17h6"/></svg></span><h3>Reporter &mdash; MBRR</h3><p class="intro">MBRR schedules, GUID-linked and reconciled to source.</p><ul><li>The NT v7.1 MBRR pack &mdash; A, SA and SC schedules, annual and in-year</li><li>s71 and s72 reporting; period types ORGB/TABB/ADJB/M01&ndash;M12/PAUD</li><li>Mandatory reconciliation gates before anything leaves for NT</li><li>Excel and PDF export, NT-ready</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v5h5"/><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M8 13l2 2 2-3 2 2"/></svg></span><h3>Financial Reporting &mdash; AFS</h3><p class="intro">GRAP annual financial statements, straight from your ledger.</p><ul><li>Financial position, performance, cash flow &amp; net assets</li><li>Trial-balance import and adjusting journals</li><li>Disclosure notes and auditor (PBC) pack export</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13a0 0 0 0 1 0 0H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M9 13h6M9 17h6M9 9h2"/></svg></span><h3>Document Builder</h3><p class="intro">Compliance-ready documents generated from your platform's data.</p><ul><li>Budget books, council reports and annual financial statements (AFS)</li><li>Built from your platform's data, not retyped</li><li>Consistent, audit-trail-backed output</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></span><h3>Asset Management</h3><p class="intro">The full GRAP 17 asset lifecycle, register to disposal.</p><ul><li>Asset register with GRAP 17 depreciation runs</li><li>Verification, condition assessment and disposal</li><li>Asset Management Strategy &amp; Plan (AMP)</li><li>Physical asset tracking and reconciliation</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18l-2 11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><circle cx="9" cy="21" r="1"/><circle cx="17" cy="21" r="1"/><path d="M3 6 2 3"/></svg></span><h3>SCM / Expenditure Pack</h3><p class="intro">Procurement with the controls and audit trail AGSA expects.</p><ul><li>CSD-ready vendor verification &mdash; structured capture now, live National Treasury CSD lookup on accreditation</li><li>Requisition &rarr; RFQ &rarr; BEC/BAC &rarr; award, with separation-of-duties enforced</li><li>MBD declarations and automated three-way match</li><li>Irregular &amp; unauthorised (UIFW) expenditure register with ratification</li><li>Contract register with commitments and expiry tracking</li><li>Configurable workflows &amp; forms, mapped to your delegations</li><li>Tamper-evident, hash-verified Pack snapshots for the audit trail</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Governance &amp; Assurance</h3><p class="intro">The oversight layer &mdash; risk to resolution, with the evidence attached.</p><ul><li>Risk register with mitigation tracking</li><li>Compliance calendar for statutory deadlines</li><li>AGSA audit-findings tracking with evidence</li><li>Certificates and records management with retention rules</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M9 9h6M9 13h4"/></svg></span><h3>Tso &mdash; the built-in AI assistant</h3><p class="intro">An assistant that knows your numbers, inside the platform.</p><ul><li>Briefings generated from your municipality's own data</li><li>Drafts for letters, reports and responses</li><li>Support tickets with escalation to a human at Tiro</li></ul></div>
+        <div class="mod"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.7 2.5 15.3 0 18"/></svg></span><h3>Portals &amp; Integration</h3><p class="intro">Open at the edges &mdash; for suppliers, the public and your other systems.</p><ul><li>Supplier portal &mdash; MBD forms completed online</li><li>Public IDP comment portal (MSA s29)</li><li>ERP adapter framework with a retrying outbound queue</li><li>Ingest APIs for asset-maintenance, project-progress and council-resolution feeds</li><li>Headless CMS for the municipal website, plus go-live data migration</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="why">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Why Tiro</span>
+        <h2>Built, not just promised.</h2>
+        <p>Most municipal software means a multi-year rollout and a support ticket. Tiro means a platform that already works &mdash; and a person who answers.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item"><div class="n">01</div><h3>A working app</h3><p>Not a roadmap or a pitch deck &mdash; a platform that already runs the lifecycle.</p></div>
+        <div class="why-item"><div class="n">02</div><h3>mSCOA-native</h3><p>Designed around the chart and National Treasury rules from day one, not bolted on.</p></div>
+        <div class="why-item"><div class="n">03</div><h3>Founder-led</h3><p>Direct expertise and fast turnaround &mdash; no call-centre queue, no account layers.</p></div>
+        <div class="why-item"><div class="n">04</div><h3>Compliance-first</h3><p>Every output ties back to MFMA, NT and an audit-ready trail with tenant isolation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="who" class="serve">
+    <div class="wrap">
+      <div class="head center">
+        <span class="eyebrow">Who we serve</span>
+        <h2>Built for the people who run municipal finance</h2>
+        <p>From the district CFO to the desk that captures the data string &mdash; Tiro fits the whole finance function.</p>
+      </div>
+      <div class="serve-grid">
+        <div class="serve-card"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></span><h3>District &amp; local municipalities</h3><p>One platform across the IDP, budget, reporting and procurement mandate.</p></div>
+        <div class="serve-card"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 8l7-5 7 5"/><path d="M5 8v8l7 5 7-5V8"/></svg></span><h3>CFOs &amp; the BTO</h3><p>Credible numbers, defensible submissions and a clean line to a clean audit.</p></div>
+        <div class="serve-card"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg></span><h3>Finance &amp; budget teams</h3><p>Less re-keying, fewer rejections &mdash; the data string is right the first time.</p></div>
+        <div class="serve-card"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Internal audit &amp; SCM</h3><p>Separation of duties, immutable evidence and an AGSA-ready audit trail.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" class="platform">
+    <div class="wrap">
+      <div class="head center">
+        <span class="eyebrow">How we work</span>
+        <h2>A clear path to a clean audit</h2>
+        <p>No big-bang rollout &mdash; four steps, each one delivering something you can use.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px;">
+        <div style="border-top:3px solid var(--teal);padding-top:18px;"><div style="font-size:32px;font-weight:800;color:#b6c3d2;line-height:1;">01</div><h3 style="font-size:18px;font-weight:700;color:var(--navy);margin:8px 0 7px;">Diagnose</h3><p style="font-size:15px;color:var(--muted);">A data-string and chain-credibility review &mdash; we find what National Treasury will reject before they do.</p></div>
+        <div style="border-top:3px solid var(--teal);padding-top:18px;"><div style="font-size:32px;font-weight:800;color:#b6c3d2;line-height:1;">02</div><h3 style="font-size:18px;font-weight:700;color:var(--navy);margin:8px 0 7px;">Implement</h3><p style="font-size:15px;color:var(--muted);">Stand up the platform, configured to your chart, your funding mix and your cycle.</p></div>
+        <div style="border-top:3px solid var(--teal);padding-top:18px;"><div style="font-size:32px;font-weight:800;color:#b6c3d2;line-height:1;">03</div><h3 style="font-size:18px;font-weight:700;color:var(--navy);margin:8px 0 7px;">Report</h3><p style="font-size:15px;color:var(--muted);">MBRR, s71/s72 and annual financial statements generated from your trial balance and journals &mdash; reconciled and NT-ready.</p></div>
+        <div style="border-top:3px solid var(--teal);padding-top:18px;"><div style="font-size:32px;font-weight:800;color:#b6c3d2;line-height:1;">04</div><h3 style="font-size:18px;font-weight:700;color:var(--navy);margin:8px 0 7px;">Sustain</h3><p style="font-size:15px;color:var(--muted);">Updates that track every new regulation, plus training so your team owns it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's talk</h2>
+        <p>Whether it's a data-string diagnostic, a pilot, or a tender &mdash; start here.</p>
+        <div class="crow">
+          <span><span class="ic"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><a href="mailto:info@tirodigital.co.za">info@tirodigital.co.za</a></span>
+          <span><span class="ic"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>South Africa</span>
+        </div>
+        <div style="margin-top:26px;"><a class="btn btn-primary" href="/Tiro-Digital-Capability-Statement.pdf" download>Download capability statement (PDF)</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot">
+      <div class="brand"><span class="mark"><svg viewBox="0 0 32 32" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="tgF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1bbf9e"/><stop offset="1" stop-color="#0e7a64"/></linearGradient></defs><rect width="32" height="32" rx="7" fill="url(#tgF)"/><rect x="9" y="15" width="3" height="7" rx="1.1" fill="#0b2440"/><rect x="20" y="12.5" width="3" height="9.5" rx="1.1" fill="#0b2440"/><rect x="6.5" y="8" width="19" height="3.4" rx="1.3" fill="#fff"/><rect x="14.3" y="8" width="3.4" height="14" rx="1.3" fill="#fff"/></svg></span> Tiro Digital</div>
+      <!-- EDIT: add "(Pty) Ltd" once CIPC confirms the registered name -->
+      <span>&copy; 2026 Tiro Digital &middot; South Africa</span>
+      <span class="tag">Tiro &mdash; Setswana for the work that gets done.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
